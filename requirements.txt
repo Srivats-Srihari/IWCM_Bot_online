@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-chess
+xgboost
+joblib
+stockfish
+pandas
+numpy
